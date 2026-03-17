@@ -1,25 +1,18 @@
-# Nuansa-Borneo-hackWknd
+# Nuansa AI
 
-**Nuansa** is an AI-powered platform designed to help ASEAN students understand **cultural nuances beyond translation**, enabling clearer and more respectful cross-cultural communication.
+**Nuansa AI** is an AI-powered platform designed to help ASEAN students understand **cultural nuances beyond translation**.
+The platform promotes better cross-cultural communication by combining translation, cultural interpretation, simulations, and traditional ASEAN wisdom. 
 
-This project was developed for **Case Study 3: AI for Cross-Culture Learning**.
+This project was developed for **Case Study 3: AI for Cross-Culture Learning** in BorNEO HackWknd 2026.
 
 ---
 
 # Problem
 
-ASEAN consists of diverse cultures, languages, and communication styles.
-While translation tools help users understand the **literal meaning of words**, they often fail to capture the **cultural context and intent behind messages**.
+ASEAN students often collaborate across different cultures, languages, and communication styles.
+However, literal translation tools frequently fail to capture **cultural meaning, indirect communication, and social norms**, which can lead to misunderstandings. 
 
-This can lead to misunderstandings when students collaborate across different ASEAN countries.
-
----
-
-# Solution
-
-**Nuansa** helps users understand not only *what a message says*, but also *what it means culturally*.
-
-Using AI-powered interpretation, Nuansa analyzes messages and provides explanations of the **cultural nuances**, helping users communicate more effectively across ASEAN cultures.
+Nuansa AI aims to bridge this gap by providing **AI-assisted cultural interpretation and experiential learning tools**.
 
 ---
 
@@ -27,63 +20,67 @@ Using AI-powered interpretation, Nuansa analyzes messages and provides explanati
 
 ### Cultural Interpreter
 
-Users can paste a message received from someone in another ASEAN country. Nuansa provides:
+Analyzes messages across ASEAN languages and provides:
 
-* Translation of the message
-* Cultural interpretation of the message
+* English translation
+* Cultural interpretation
 * Context explanation
-* Suggested culturally appropriate response
-
-This helps users avoid misunderstandings and respond more appropriately.
-
----
+* Suggested polite responses
 
 ### Cultural Simulation
 
-AI-generated scenarios that allow users to practice intercultural communication through interactive responses and explanations.
+Interactive AI-generated scenarios that allow users to practice culturally appropriate communication and receive feedback.
+
+### Pepatah & Proverb Wisdom
+
+Explores ASEAN proverbs and idioms, providing translations, meanings, and cultural insights.
+
+### Learning Prototype
+
+A user-friendly web application prototype designed in Figma demonstrating the full learning experience.
 
 ---
 
-### ASEAN Wisdom Library
+# Demo Video
 
-A collection of proverbs and idioms from ASEAN cultures with AI explanations and cultural context.
+Watch our project demo:
+
+**Demo Video:**
+[https://drive.google.com/file/d/123Xjjgug6r5Ld8zY9YTDpU3U4nMXcqBw/view?usp=drive_link]
+
+---
+
+# Documentation
+
+Full project documentation and report:
+
+**Documentation:**
+[https://docs.google.com/document/d/1zbKM0oqvegmA1gtWBwDRcyjQFRDTPvGLfLDPXbuyfsc/edit?usp=drive_link]
 
 ---
 
 # Prototype
 
 Figma Prototype:
-https://shorturl.at/90EYA
+[https://shorturl.at/90EYA]
 
 ---
 
-# Demo Video
+# Team
 
-Watch our demo video here:
+Team **hehehehe**
 
-[Insert demo video link here]
-
----
-
-# Target Users
-
-* ASEAN university students
-* International student collaborators
-* Anyone communicating across ASEAN cultures
+* Nurazreen Binti Saidin (Team Leader)
+* Nur Liyana Raudah Binti Adi Yusman
+* Shaurah Binti Sasha
+* Nur Insyirah Binti Mohd Isham
 
 ---
 
-# Impact
+# AI Acknowledgement
 
-Nuansa promotes:
+This project utilizes several AI tools:
 
-* Better cross-cultural communication
-* Greater understanding of ASEAN cultural values
-* More respectful and effective collaboration among students in the region
-
----
-
-# Built For
-
-Hackathon: **BorNEO HackWknd 2026**
-Case Study: **AI for Cross-Culture Learning**
+* **Google Gemini AI** – used for cultural interpretation, simulations, and proverb analysis.
+* **ChatGPT** – assisted in documentation drafting and idea refinement.
+* **Figma** – used for UI/UX prototyping and interface design. 
